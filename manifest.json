@@ -1,0 +1,23 @@
+{
+  "name": "TPPKu Bapperida",
+  "short_name": "TPPKu",
+  "description": "Aplikasi TPP Bapperida Provinsi Bengkulu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f6ff",
+  "theme_color": "#4a6cf7",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://i.ibb.co.com/LXmVFS5n/LOGO-TPPKu-512.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co.com/LXmVFS5n/LOGO-TPPKu-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
